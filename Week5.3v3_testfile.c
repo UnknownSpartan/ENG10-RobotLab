@@ -215,7 +215,7 @@ void GreenMove(){
 			int exitSpeed = 90;
 			motor[rightMotor] = exitSpeed;
 			motor[leftMotor] = exitSpeed;
-			wait1Msec(10000);
+			wait1Msec(1000);
 		}
 		else if(SensorValue[SonarR] > 200) {
 			motor[rightMotor] = spin_speed;
