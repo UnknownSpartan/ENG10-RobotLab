@@ -25,6 +25,9 @@ Hello and welcome! This repository represents the culmination of a six week robo
 
 # Project Description
 In this project, a group of six members were challanged to design and build a robot capable of detecting infared beacons, navigate itself towards them, physically deactivate them and ultimately find its way out of an arena without human intervention.
+<p align = "center">
+Watch Our Robot In Action! (Click the image below)
+</p> 
 <p align="center">
   <a href="https://youtu.be/xsqHW24Dc5g">
     <img src="Images/Thumbnail.png" width="500" alt="Watch Our Robot In Action!">
