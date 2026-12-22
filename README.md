@@ -16,29 +16,33 @@ Group Members: Adam Reyes, Aryan Chugh, Breshna Mumtaz, Bryan Pham, Trevor Matsu
 </table>
 
 ## Robotics Project: Autonomous Beacon-Tracking Robot
-Hello and welcome! This repository represents the culmination of a 6 week joint robotics project, developed as part of the introduction to engineering course at San José State University. Our motivation for this project stemmed from our collective interest in robotics and the opportunity explore the integration of mechanical design, electronics, and programming to create an autonomous system.
+Hello and welcome! This repository represents the culmination of a six week robotics project, developed as part of the introduction to engineering course at San José State University. Our motivation for this project stemmed from our teams collective interest in robotics and the opportunity to explore the integration of mechanical design, electronics, and programming to create an autonomous system.
 
-### Table of Contents
-- [RobotC Final Script]
-- [Robotics Project Report]
-- [Lab Presentation]
-
+### Main Content:
+- [RobotC Final Script](Week_6/Robotics_Project_RobotC_Week6v4_Final.c)
+- [Robotics Project Report](Report/Robot_Project_Report.pdf)
+- [Lab Presentation](Report/Robtics_Lab_Presentation.pdf)
 
 # Project Description
 In this project, a group of six members were challanged to design and build a robot capable of detecting infared beacons, navigate itself towards them, physically deactivate them and ultimately find its way out of an arena without human intervention.
 
-
-The robot was designed using parts from Vex Robotics; Vex Cortex (micro-controller) was programmed with [RobotC](https://www.robotc.net/) (essentially C)
-
 ### Team Roles
-- Electrical
+- Electrical Team: 
   - Aryan Chugh
   - Bryan Pham
-- Programming
+- Programming Team:
   - Adam Reyes
   - Ty Schoevers
-- Mechanical
+- Mechanical Team: 
   - Breshna Mumtaz
-  - Trevor Matsuda 
+  - Trevor Matsuda
+
+## Project Steps
+The robot was designed using parts from Vex Robotics; Vex Cortex (micro-controller) was programmed with [RobotC](https://www.robotc.net/) (essentially C)
+
+# Contacts
+Ty Schoevers: 
+- Email: ty.schoevers@sjsu.edu
+- [LinkedIn](https://www.linkedin.com/in/ty-schoevers/)
 
 
