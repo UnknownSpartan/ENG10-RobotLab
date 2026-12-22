@@ -23,7 +23,7 @@ Hello and welcome! This repository represents the culmination of a six week robo
 - [Robotics Project Report](Report/Robot_Project_Report.pdf)
 - [Lab Presentation](Report/Robtics_Lab_Presentation.pdf)
 
-# Project Description
+## Project Description
 In this project, a group of six members were challanged to design and build a robot capable of detecting infared beacons, navigate itself towards them, physically deactivate them and ultimately find its way out of an arena without human intervention.
 <p align = "center">
 Watch Our Robot In Action! (Click the image below)
@@ -45,10 +45,12 @@ Watch Our Robot In Action! (Click the image below)
   - Breshna Mumtaz
   - Trevor Matsuda
 
+<!--
 ## Project Steps
 The robot was designed using parts from Vex Robotics; Vex Cortex (micro-controller) was programmed with [RobotC](https://www.robotc.net/) (essentially C)
+-->
 
-# Contacts
+### Contacts
 Ty Schoevers: 
 - Email: ty.schoevers@sjsu.edu
 - [LinkedIn](https://www.linkedin.com/in/ty-schoevers/)
