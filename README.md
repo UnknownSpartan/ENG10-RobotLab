@@ -21,15 +21,11 @@
 </table>
 
 # Robotics Project: Autonomous Beacon-Tracking Robot
-Hello and welcome! This repository represents the culmination of a six week robotics project, developed as part of the introduction to engineering course at San José State University. Our motivation for this project stemmed from our teams collective interest in robotics and the opportunity to explore the integration of mechanical design, electronics, and programming to create an autonomous system.
+Meet Little Clanker! The culmination of a six-week robotics project developed as part of our Introduction to Engineering course at San José State University.
 
-### Project Resources:
-- [RobotC Final Script](Week_6/Robotics_Project_RobotC_Week6v4_Final.c)
-- [Robotics Project Report](Report/Robot_Project_Report.pdf)
-- [Lab Presentation](Report/Robtics_Lab_Presentation.pdf)
+Our motivation for this project stemmed from our team's collective interest in robotics and the opportunity to explore how mechanical design, electronics, and programming can come together to create an autonomous system.
 
-## Project Description
-In this project, a group of six engineering students were challanged to design and build a robot capable of detecting infared beacons, navigate itself towards them, physically deactivate and ultimately remove one of the beacons out of an arena without human intervention.
+From mechanical redesigns and hardware failures to programming challenges, this repository documents our journey in bringing Little Clanker to life.
 
 <p align = "center">
 Watch Our Robot In Action! (Click the image below)
@@ -40,7 +36,28 @@ Watch Our Robot In Action! (Click the image below)
   </a>
 </p>
 
-#### Design Goals: 
+## The Mission
+
+Imagine a robot tasked with turning off a stove and retrieving medication for someone, all without human intervention. How would we design a system capable of recognizing its surroundings, making decisions, and physically interacting with its environment?
+
+To simulate this scenario, Little Clanker was challenged to complete four objectives within an arena:
+
+1. Locate and navigate toward the red infrared beacon.
+
+2. Deactivate the red beacon using a mechanical arm.
+
+3. Locate and navigate toward the green infrared beacon.
+
+4. Capture the green beacon and transport it out of the arena.
+
+
+### Project Resources:
+- [RobotC Final Script](Week_6/Robotics_Project_RobotC_Week6v4_Final.c)
+- [Robotics Project Report](Report/Robot_Project_Report.pdf)
+- [Lab Presentation](Report/Robtics_Lab_Presentation.pdf)
+
+
+#### Design Requirements: 
 - Mass of robot < 2.0kg
 - Completion time < 20 secs
 #### Designs Specifications:
@@ -48,6 +65,8 @@ Watch Our Robot In Action! (Click the image below)
 - Arm Mechanism for deactiviating beacons
 - Stable chassis and functioning drivetrain
 - State based programming for 
+
+
 
 ### Team Roles
 - Electrical Team: Soldered components and built the (IRB) 
@@ -60,7 +79,35 @@ Watch Our Robot In Action! (Click the image below)
   - Breshna Mumtaz
   - Trevor Matsuda
 
-### Project Steps
+### Project Development 
+Week 1 — Initial Design & Planning: 
+
+Establish design requirements, distribute team roles, and develop initial concepts.
+
+Week 2 — Subsystem Development
+   
+Construct initial mechanical and electrical systems and develop basic motor control.
+
+Week 3 — Beacon Detection
+   
+   Integrate the IR board and develop beacon detection and navigation logic.
+
+Week 4 — Mechanism Integration
+   
+   Integrate beacon actuation with autonomous navigation.
+
+Week 5 — System Testing
+   
+   Test individual states, troubleshoot failures, and refine the mechanical and software systems.
+
+Week 6 — Final Integration & Demonstration
+   
+   Complete mission testing and evaluate performance against design requirements.
+
+
+
+
+
 
 The robot was designed using parts from Vex Robotics; Vex Cortex (micro-controller) was programmed with [RobotC](https://www.robotc.net/) (essentially C). 
 
