@@ -30,7 +30,7 @@ Watch Our Robot In Action! (Click the image below)
 </p> 
 <p align="center">
   <a href="https://youtu.be/xsqHW24Dc5g">
-    <img src="Images/Thumbnail.png" width="500" alt="Watch Our Robot In Action!">
+    <img src="Images/Thumbnail.jpg" width="500" alt="Watch Our Robot In Action!">
   </a>
 </p>
 
